@@ -85,10 +85,6 @@ CREATE TABLE IF NOT EXISTS student_info (
    DB_NAME=studentdb
    ```
 
-> [!WARNING]
-> Never commit your `.env` file to version control. The `.gitignore` file is pre-configured to keep your credentials safe.
-
----
 
 ## Running the Application
 
